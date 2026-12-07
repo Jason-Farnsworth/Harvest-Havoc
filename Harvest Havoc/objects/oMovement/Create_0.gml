@@ -1,4 +1,4 @@
-var move = 0;
+move = 0;
 
 //MOBILE OPTIMIZATION
 if (global.TOUCH_CONTROLS = true){
