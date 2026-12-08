@@ -7,7 +7,7 @@ if (pause){
 	if (global.gameMode == "survival") oSpawnSurvival.alarm[0] = -1;
 	//instance_deactivate_all(true);
 	
-	if keyboard_check_pressed(ord("R")){
+	/*if keyboard_check_pressed(ord("R")){
 		instance_destroy(oDarken, false);
 		//instance_activate_all();
 		pause = false;
@@ -23,10 +23,10 @@ if (pause){
 			global.hard_player_high_score = 0;
 		}
 		if (global.gameMode == "time"){
-			/*global.min_player_high_score = 0; //Why is this becoming undefined?
-			global.sec_player_high_score = 0;
-			global.mil_player_high_score = 0;
-			global.time_player_high_score = string(global.min_player_high_score) + ":" + "0" + string(global.sec_player_high_score) + "." + string(global.mil_player_high_score);*/
+			//global.min_player_high_score = 0; //Why is this becoming undefined?
+			//global.sec_player_high_score = 0;
+			//global.mil_player_high_score = 0;
+			//global.time_player_high_score = string(global.min_player_high_score) + ":" + "0" + string(global.sec_player_high_score) + "." + string(global.mil_player_high_score);
 			global.time_player_high_score = 0;
 		}
 		if (global.gameMode == "survival"){
@@ -44,9 +44,9 @@ if (pause){
 			ini_write_real("save2", "Hard High Score", global.hard_player_high_score);
 		}
 		if (global.gameMode == "time"){
-			/*ini_write_real("save3", "Best Min Time", global.min_player_high_score);
-			ini_write_real("save4", "Best Sec Time", global.sec_player_high_score);
-			ini_write_real("save5", "Best Mil Time", global.mil_player_high_score);*/
+			//ini_write_real("save3", "Best Min Time", global.min_player_high_score);
+			//ini_write_real("save4", "Best Sec Time", global.sec_player_high_score);
+			//ini_write_real("save5", "Best Mil Time", global.mil_player_high_score);
 			ini_write_real("save3", "Time High Score", global.time_player_high_score);
 		}
 		if (global.gameMode == "survival"){
@@ -54,7 +54,7 @@ if (pause){
 		}
 		ini_close();
 		
-	}
+	}*/
 }
 else if (game_over){
 	//game_end()
@@ -126,15 +126,15 @@ else if (game_over){
 		global.firstTime = false;
 	}
 	
-	if keyboard_check_pressed(ord("R")){
-		/*if (global.player_score >= 50000){
-			global.player_score = 50000;
-		}
-		else{
-			global.player_score = 0;
-			global.player_level = "Level 1"
-			global.grav = 2;
-		}*/
+	/*if keyboard_check_pressed(ord("R")){
+		//if (global.player_score >= 50000){
+		//	global.player_score = 50000;
+		//}
+		//else{
+		//	global.player_score = 0;
+		//	global.player_level = "Level 1"
+		//	global.grav = 2;
+		//}
 		global.player_score = 0;
 		global.player_level = "Level 1"
 		if (global.gameMode == "normal"){
@@ -188,7 +188,7 @@ else if (game_over){
 	else if keyboard_check_pressed(ord("D")){
 		global.showNewModeMessage = false;
 		room_goto(rm_ModeMenu);
-	}
+	}*/
 }
 
 else if (global.gameMode == "time" and global.timer_end = true){ //This must be a separate check for when the player survives the timer
@@ -260,7 +260,7 @@ else if (global.gameMode == "time" and global.timer_end = true){ //This must be 
 
 	}
 	
-	if keyboard_check(ord("R")){
+	/*if keyboard_check(ord("R")){
 		global.player_score = 0;
 		global.grav = 4;
 		global.player_lives = 3;
@@ -297,5 +297,5 @@ else if (global.gameMode == "time" and global.timer_end = true){ //This must be 
 	else if keyboard_check_pressed(ord("D")){
 		global.showNewModeMessage = false;
 		room_goto(rm_ModeMenu);
-	}
+	}*/
 }

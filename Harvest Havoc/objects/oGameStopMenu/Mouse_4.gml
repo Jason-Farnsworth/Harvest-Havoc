@@ -1,6 +1,4 @@
 if (oControl.pause){
-	room_goto(rm_Menu);
-		
 	ini_open("savedata.ini");
 	if (global.gameMode == "normal"){
 		ini_write_real("save1", "High Score", global.normal_player_high_score);
@@ -18,8 +16,10 @@ if (oControl.pause){
 		ini_write_real("save4", "Survival High Score", global.survival_player_high_score);
 	}
 	ini_close();
+	room_goto(rm_Menu);
 }
 
 if (oControl.game_over) or (global.gameMode == "time" and global.timer_end = true){
+	global.showNewModeMessage = false;
 	room_goto(rm_Menu);
 }

@@ -26,23 +26,26 @@ if (oControl.game_over){
 		oSpawnSurvival.alarm[0] = 30;
 	}
 	//global.player_score = 50000;
-	for (var i=0; i<array_length(objects); i+=1){
-		instance_destroy(objects[i], false);
+	for (var i=0; i<array_length(oControl.objects); i+=1){
+		instance_destroy(oControl.objects[i], false);
 	}
 	instance_destroy(oSnowball, false)
 	instance_destroy(oDarken, false);
 	oFarmer.x = 670;
 	oFarmer.y = 540;
-	game_over = false;
+	oControl.game_over = false;
 	oFarmer.hasBoot = false;
 	oFarmer.canDestroy = false;
 	oFarmer.hasBootTimer = 400;
 	oFarmer.canDestroyTimer = 400;
 	oFarmer.flashActive = false;
 	oFarmer.flashAlpha = 0;
-	screen_create = false;
+	oControl.screen_create = false;
 	global.GloveHelp = false;
 	global.showNewModeMessage = false;
+	instance_destroy(oGameStopMenu)
+	instance_destroy(oGameStopRestart)
+	instance_destroy(oGameStopMode)
 }
 
 
@@ -51,27 +54,31 @@ if (global.gameMode == "time" and global.timer_end = true){
 	global.grav = 4;
 	global.player_lives = 3;
 	//global.player_score = 50000;
-	for (var i=0; i<array_length(objects); i+=1){
-		instance_destroy(objects[i], false);
+	for (var i=0; i<array_length(oControl.objects); i+=1){
+		instance_destroy(oControl.objects[i], false);
 	}
 	instance_destroy(oDarken, false);
 	oFarmer.x = 670;
 	oFarmer.y = 540;
-	game_over = false;
+	oControl.game_over = false;
 	oFarmer.hasBoot = false;
 	oFarmer.canDestroy = false;
 	oFarmer.hasBootTimer = 400;
 	oFarmer.canDestroyTimer = 400;
 	oFarmer.flashActive = false;
 	oFarmer.flashAlpha = 0;
-	screen_create = false;
+	oControl.screen_create = false;
 	global.GloveHelp = false;
 	global.showNewModeMessage = false;
-	timer_win = false;
+	oControl.timer_win = false;
 	global.timer_end = false;
 	global.timer_mil = 0;
 	global.timer_sec = 0;
 	global.timer_min = 2;
 	oSpawnTime.alarm[0] = 6;
-	timer_settings = false;
+	oControl.timer_settings = false;
+	global.showNewModeMessage = false;
+	instance_destroy(oGameStopMenu)
+	instance_destroy(oGameStopRestart)
+	instance_destroy(oGameStopMode)
 }

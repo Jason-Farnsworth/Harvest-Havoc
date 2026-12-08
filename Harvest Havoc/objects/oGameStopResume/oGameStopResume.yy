@@ -7,7 +7,7 @@
   "managed":true,
   "name":"oGameStopResume",
   "overriddenProperties":[
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"oGameStopParent","path":"objects/oGameStopParent/oGameStopParent.yy",},"propertyId":{"name":"optionText","path":"objects/oGameStopParent/oGameStopParent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Resume",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"oGameStopParent","path":"objects/oGameStopParent/oGameStopParent.yy",},"propertyId":{"name":"optionText","path":"objects/oGameStopParent/oGameStopParent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Resume\\nGame",},
   ],
   "parent":{
     "name":"Mobile",
