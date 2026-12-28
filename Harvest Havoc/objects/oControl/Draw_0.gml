@@ -1,6 +1,7 @@
 draw_set_color(c_white);
 draw_set_font(fScore);
 draw_set_halign(fa_center);
+draw_set_valign(fa_top)
 if (global.gameMode == "normal" or global.gameMode == "hard" or global.gameMode == "survival"){
 	draw_text(580, 660, "Score: " + string(global.player_score));
 	//draw_text(570, 100, "move text test");

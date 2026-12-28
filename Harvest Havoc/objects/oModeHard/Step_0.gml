@@ -10,7 +10,7 @@ else
 if position_meeting(mouse_x, mouse_y, self)
 {
    oModeDetail.modeOption = "Hard"
-   show_debug_message("hard")
+   //show_debug_message("hard")
 }
 else
 {
