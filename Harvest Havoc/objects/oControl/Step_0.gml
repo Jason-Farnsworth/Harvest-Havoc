@@ -1,3 +1,8 @@
+if (os_is_paused())
+{
+	oControl.pause = true;
+	show_debug_message("pause")
+}
 if (pause){
 	if (screen_create == false){
 		instance_create_layer(x, y, "Info_Screen", oDarken);

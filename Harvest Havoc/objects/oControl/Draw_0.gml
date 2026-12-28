@@ -3,6 +3,7 @@ draw_set_font(fScore);
 draw_set_halign(fa_center);
 if (global.gameMode == "normal" or global.gameMode == "hard" or global.gameMode == "survival"){
 	draw_text(580, 660, "Score: " + string(global.player_score));
+	//draw_text(570, 100, "move text test");
 	draw_text(580, 720, string(global.player_level));
 	if (global.gameMode == "normal"){
 		draw_text(820, 660, "High Score: " + string(global.normal_player_high_score));
