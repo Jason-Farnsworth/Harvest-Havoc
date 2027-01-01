@@ -1,6 +1,14 @@
 {
   "$GMAndroidOptions":"v1",
   "%Name":"Android",
+  "ConfigValues":{
+    "Mobile":{
+      "option_android_version":"2.0.0",
+      "option_android_icon_adaptive_ldpi":"icons_adaptive/ldpi.png",
+      "option_android_icon_adaptive_generate":"true",
+      "option_android_icon_xhdpi":"icons/xhdpi.png",
+    },
+  },
   "name":"Android",
   "option_android_application_tag_inject":"",
   "option_android_arch_arm64":true,

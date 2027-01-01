@@ -18,5 +18,6 @@ switch(os_type)
 	
 	case os_android:
 		global.TOUCH_CONTROLS = true;
+		device_mouse_dbclick_enable(false); //disallows Gamemaker to detect 2 quick taps in a row as a right mouse click
 	break;
 }

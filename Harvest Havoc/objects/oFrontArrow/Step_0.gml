@@ -17,6 +17,8 @@ if (frontArrowTouch == -1){
 			if (position_meeting(device_mouse_x(i), device_mouse_y(i), id)){
 				frontArrowTouch = i;
 				mobile_key_right = true;
+				//show_debug_message("right" + string(mobile_key_right))
+				//oBackArrow.mobile_key_left = false; //suggested by Rafael - test and see if this fixes it?
 			}
 		}
 	}
